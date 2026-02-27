@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ember & Bloom | Luxury Waxing & Body Wellness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --color-sand: #F5F1ED;
+            --color-cream: #FFFDFB;
+            --color-cocoa: #4A3728;
+            --color-gold-visible: #A68641; 
+            --color-gold-matte: #C5A059; 
+            --color-gold-dark: #8E6E32;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--color-cream);
+            color: var(--color-cocoa);
+        }
+
+        h1, h2, h3, .heading-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .text-gold-brand {
+            color: var(--color-gold-visible);
+            font-weight: 700;
+        }
+
+        .gold-bg {
+            background-color: var(--color-gold-matte);
+            transition: all 0.3s ease;
+        }
+
+        .gold-bg:hover {
+            background-color: var(--color-gold-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .border-gold-brand {
+            border-color: var(--color-gold-matte);
+        }
+
+        .fade-in {
+            animation: fadeIn 1.5s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--color-cream); }
+        ::-webkit-scrollbar-thumb { background: var(--color-gold-matte); border-radius: 10px; }
+        
+        .nav-link:hover { color: var(--color-gold-visible); }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/95 backdrop-blur-md border-b border-sand py-4">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <img src="https://i.ibb.co/WNfhzxZQ/Gemini-Generated-Image-go4g2ago4g2ago4g.png" class="w-10 h-10 rounded-full object-cover border border-gold-brand" alt="Ember & Bloom Logo">
+                <span class="heading-font text-lg md:text-xl font-bold tracking-widest uppercase text-gold-brand">Ember & Bloom</span>
+            </div>
+            <div class="hidden lg:flex space-x-8 text-sm uppercase tracking-widest font-bold">
+                <a href="#home" class="nav-link transition-colors">Home</a>
+                <a href="#philosophy" class="nav-link transition-colors">Philosophy</a>
+                <a href="#experience" class="nav-link transition-colors">Experience</a>
+                <a href="#rituals" class="nav-link transition-colors">Rituals</a>
+                <a href="#contact" class="nav-link transition-colors">Contact</a>
+            </div>
+            <a href="https://wa.me/254140118820?text=Hello%20Ember%20%26%20Bloom%2C%20I%20am%20ready%20to%20bloom.%20I%27d%20love%20to%20book%20a%20wellness%20ritual.%20Please%20guide%20me%20through%20your%20waxing%20and%20wellness%20services%20so%20I%20can%20choose%20my%20journey." 
+               target="_blank"
+               class="gold-bg text-white px-6 py-2 rounded-full text-xs uppercase tracking-tighter shadow-md font-bold">
+                Book Ritual
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden pt-20">
+        <div class="absolute inset-0 bg-black/40 z-10"></div>
+        <div class="absolute inset-0 parallax-bg" style="background-image: url('https://i.ibb.co/wZB8njjd/Gemini-Generated-Image-nt1isjnt1isjnt1i.png');"></div>
+        
+        <div class="relative z-20 text-center px-6 max-w-4xl fade-in">
+            <h1 class="text-5xl md:text-8xl text-white mb-6 font-light leading-tight">
+                Soft Strength. <br>
+                <span class="italic text-gold-brand">Inner Warmth.</span> Becoming.
+            </h1>
+            <p class="text-white/95 text-lg md:text-xl font-medium tracking-wide max-w-2xl mx-auto mb-10">
+                A luxury body wellness studio dedicated to the ritual of reconnection. Honor your body as it is.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#rituals" class="bg-white text-cocoa px-10 py-4 rounded-sm uppercase text-sm tracking-widest font-bold hover:bg-sand transition-all shadow-xl">
+                    View Rituals
+                </a>
+                <a href="https://wa.me/254140118820?text=Hello%20Ember%20%26%20Bloom%2C%20I%20am%20ready%20to%20bloom.%20I%27d%20love%20to%20book%20a%20wellness%20service.%20Please%20share%20your%20waxing%20and%20body%20wellness%20options%20with%20me." 
+                   target="_blank"
+                   class="border-2 border-gold-brand text-white px-10 py-4 rounded-sm uppercase text-sm tracking-widest font-bold hover:bg-gold-brand hover:text-white transition-all backdrop-blur-sm">
+                    Book Now
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 animate-bounce">
+            <i data-lucide="chevron-down" class="text-gold-brand w-8 h-8"></i>
+        </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section id="philosophy" class="py-24 px-6 bg-sand relative overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="order-2 md:order-1">
+                    <h2 class="text-4xl md:text-5xl mb-8 leading-snug">The Meaning of <br><span class="text-gold-brand italic">Ember & Bloom</span></h2>
+                    <div class="space-y-8">
+                        <div>
+                            <h3 class="text-xl font-bold mb-2 flex items-center gap-2 text-gold-brand uppercase tracking-widest">
+                                <i data-lucide="flame" class="w-5 h-5"></i> Ember
+                            </h3>
+                            <p class="text-cocoa/90 leading-relaxed font-medium italic">
+                                A glowing coal after fire. It signifies warmth, inner strength, and quiet power.
+                            </p>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2 flex items-center gap-2 text-gold-brand uppercase tracking-widest">
+                                <i data-lucide="flower-2" class="w-5 h-5"></i> Bloom
+                            </h3>
+                            <p class="text-cocoa/90 leading-relaxed font-medium italic">
+                                Growth, softness, and flourishing. The natural outcome of self-care.
+                            </p>
+                        </div>
+                        <div class="pt-6 border-t border-gold-brand/20">
+                            <p class="text-lg leading-relaxed mb-6 font-medium">
+                                This is not about "removing hair." It is about reconnecting with your body in a safe, affirming, luxurious space. We honor the body exactly as it is.
+                            </p>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="flex items-center gap-2 text-[10px] md:text-xs uppercase tracking-wider font-bold text-gold-brand">
+                                    <i data-lucide="check-circle" class="w-4 h-4"></i> No Body Shaming
+                                </div>
+                                <div class="flex items-center gap-2 text-[10px] md:text-xs uppercase tracking-wider font-bold text-gold-brand">
+                                    <i data-lucide="check-circle" class="w-4 h-4"></i> Emotional Safety
+                                </div>
+                                <div class="flex items-center gap-2 text-[10px] md:text-xs uppercase tracking-wider font-bold text-gold-brand">
+                                    <i data-lucide="check-circle" class="w-4 h-4"></i> All Stories Welcome
+                                </div>
+                                <div class="flex items-center gap-2 text-[10px] md:text-xs uppercase tracking-wider font-bold text-gold-brand">
+                                    <i data-lucide="check-circle" class="w-4 h-4"></i> Radical Acceptance
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 relative">
+                    <div class="aspect-[4/5] bg-cocoa overflow-hidden rounded-sm shadow-2xl relative z-10 border-4 border-gold-brand/20">
+                        <img src="https://i.ibb.co/jv5y0BWt/Gemini-Generated-Image-lhej7qlhej7qlhej.png" alt="Ember and Bloom Philosophy" class="w-full h-full object-cover opacity-95 hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="absolute -bottom-10 -right-10 w-64 h-64 gold-bg opacity-10 rounded-full blur-3xl -z-0"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Journey -->
+    <section id="experience" class="py-24 px-6 bg-white">
+        <div class="max-w-5xl mx-auto text-center mb-16">
+            <h2 class="text-4xl md:text-5xl mb-4 text-gold-brand">The Therapeutic Journey</h2>
+            <p class="text-cocoa/60 uppercase tracking-[0.4em] text-xs font-bold">Experience the ritual</p>
+        </div>
+
+        <div class="max-w-7xl mx-auto relative px-4">
+            <div class="absolute top-1/2 left-0 w-full h-px bg-gold-brand/20 hidden md:block"></div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="bg-sand p-8 rounded-sm relative z-10 shadow-sm border-t-4 border-gold-brand/30 hover:border-gold-brand hover:shadow-md transition-all">
+                    <span class="text-4xl font-serif text-gold-brand/30 absolute top-4 right-4 italic font-bold">01</span>
+                    <i data-lucide="wind" class="w-10 h-10 mb-6 text-gold-brand"></i>
+                    <h4 class="text-lg font-bold mb-3 uppercase tracking-wider text-gold-brand">The Arrival</h4>
+                    <p class="text-sm leading-relaxed text-cocoa/80 font-medium">Soft scents of vanilla, lavender, and sandalwood greet you. Take a grounding breath.</p>
+                </div>
+                <div class="bg-sand p-8 rounded-sm relative z-10 shadow-sm border-t-4 border-gold-brand/30 hover:border-gold-brand hover:shadow-md transition-all">
+                    <span class="text-4xl font-serif text-gold-brand/30 absolute top-4 right-4 italic font-bold">02</span>
+                    <i data-lucide="heart" class="w-10 h-10 mb-6 text-gold-brand"></i>
+                    <h4 class="text-lg font-bold mb-3 uppercase tracking-wider text-gold-brand">The Ritual</h4>
+                    <p class="text-sm leading-relaxed text-cocoa/80 font-medium">A short grounding breath before we begin. Reassurance and gentle technique throughout.</p>
+                </div>
+                <div class="bg-sand p-8 rounded-sm relative z-10 shadow-sm border-t-4 border-gold-brand/30 hover:border-gold-brand hover:shadow-md transition-all">
+                    <span class="text-4xl font-serif text-gold-brand/30 absolute top-4 right-4 italic font-bold">03</span>
+                    <i data-lucide="sparkles" class="w-10 h-10 mb-6 text-gold-brand"></i>
+                    <h4 class="text-lg font-bold mb-3 uppercase tracking-wider text-gold-brand">The Afterglow</h4>
+                    <p class="text-sm leading-relaxed text-cocoa/80 font-medium">Soothing oils followed by a personalized affirmation card to carry your light.</p>
+                </div>
+                <div class="bg-sand p-8 rounded-sm relative z-10 shadow-sm border-t-4 border-gold-brand/30 hover:border-gold-brand hover:shadow-md transition-all">
+                    <span class="text-4xl font-serif text-gold-brand/30 absolute top-4 right-4 italic font-bold">04</span>
+                    <i data-lucide="coffee" class="w-10 h-10 mb-6 text-gold-brand"></i>
+                    <h4 class="text-lg font-bold mb-3 uppercase tracking-wider text-gold-brand">The Release</h4>
+                    <p class="text-sm leading-relaxed text-cocoa/80 font-medium">A cup of warm herbal tea as you transition back into the world, feeling renewed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rituals (Pricing) -->
+    <section id="rituals" class="py-24 px-6 bg-sand/50">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl mb-6 text-gold-brand">Our Wellness Rituals</h2>
+                <div class="w-24 h-1 bg-gold-brand mx-auto mb-8 rounded-full"></div>
+                <p class="text-cocoa italic text-lg font-medium">Soft luxury. Premium care. Absolute privacy.</p>
+            </div>
+
+            <div class="space-y-6">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-gold-brand/20 pb-4 group gap-4">
+                    <div class="flex-1">
+                        <h4 class="text-xl font-bold group-hover:text-gold-brand transition-colors uppercase tracking-widest text-gold-brand">The Signature Brazilian</h4>
+                        <p class="text-sm text-cocoa/70 italic font-medium">Luxury care with our premium gentle wax ritual.</p>
+                    </div>
+                    <div class="text-right flex items-center w-full sm:w-auto justify-between sm:justify-end gap-6">
+                        <span class="text-xl font-bold text-gold-brand">Ksh 3,500</span>
+                        <a href="https://wa.me/254140118820?text=Hello%20Ember%20%26%20Bloom%2C%20I%20am%20ready%20to%20bloom.%20I%27d%20love%20to%20book%20the%20Signature%20Brazilian%20waxing%20ritual.%20Please%20guide%20me%20forward." 
+                           target="_blank"
+                           class="gold-bg text-white text-[11px] px-6 py-2 rounded-sm uppercase tracking-widest font-bold shadow-sm hover:scale-105 transition-transform">Book</a>
+                    </div>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-gold-brand/20 pb-4 group gap-4">
+                    <div class="flex-1">
+                        <h4 class="text-xl font-bold group-hover:text-gold-brand transition-colors uppercase tracking-widest text-gold-brand">Full Body Bloom</h4>
+                        <p class="text-sm text-cocoa/70 italic font-medium">The complete sanctuary experience for the whole body.</p>
+                    </div>
+                    <div class="text-right flex items-center w-full sm:w-auto justify-between sm:justify-end gap-6">
+                        <span class="text-xl font-bold text-gold-brand">Ksh 12,500</span>
+                        <a href="https://wa.me/254140118820?text=Hello%20Ember%20%26%20Bloom%2C%20I%27m%20dreaming%20of%20a%20wellness%20vacation%20for%20my%20body.%20I%27d%20love%20to%20book%20the%20Full%20Body%20Bloom%20ritual." 
+                           target="_blank"
+                           class="gold-bg text-white text-[11px] px-6 py-2 rounded-sm uppercase tracking-widest font-bold shadow-sm hover:scale-105 transition-transform">Book</a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-gold-brand/20 pb-4 group gap-4">
+                    <div class="flex-1">
+                        <h4 class="text-xl font-bold group-hover:text-gold-brand transition-colors uppercase tracking-widest text-gold-brand">The Brow Artistry</h4>
+                        <p class="text-sm text-cocoa/70 italic font-medium">Mapping and shaping to honor your natural features.</p>
+                    </div>
+                    <div class="text-right flex items-center w-full sm:w-auto justify-between sm:justify-end gap-6">
+                        <span class="text-xl font-bold text-gold-brand">Ksh 1,500</span>
+                        <a href="https://wa.me/254140118820?text=Hello%20Ember%20%26%20Bloom%2C%20I%27d%20love%20to%20book%20The%20Brow%20Artistry%20wellness%20service." 
+                           target="_blank"
+                           class="gold-bg text-white text-[11px] px-6 py-2 rounded-sm uppercase tracking-widest font-bold shadow-sm hover:scale-105 transition-transform">Book</a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-gold-brand/20 pb-4 group gap-4">
+                    <div class="flex-1">
+                        <h4 class="text-xl font-bold group-hover:text-gold-brand transition-colors uppercase tracking-widest text-gold-brand">Underarm Refresh</h4>
+                        <p class="text-sm text-cocoa/70 italic font-medium">Quick, gentle, and followed by a brightening serum.</p>
+                    </div>
+                    <div class="text-right flex items-center w-full sm:w-auto justify-between sm:justify-end gap-6">
+                        <span class="text-xl font-bold text-gold-brand">Ksh 1,200</span>
+                        <a href="https://wa.me/254140118820?text=Hello%20Ember%20%26%20Bloom%2C%20I%27d%20love%20to%20book%20the%20Underarm%20Refresh%20ritual." 
+                           target="_blank"
+                           class="gold-bg text-white text-[11px] px-6 py-2 rounded-sm uppercase tracking-widest font-bold shadow-sm hover:scale-105 transition-transform">Book</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center">
+                <p class="mb-8 text-sm uppercase tracking-widest font-bold text-gold-brand">Ready to begin your transformation?</p>
+                <a href="https://wa.me/254140118820?text=Hello%20Ember%20%26%20Bloom%2C%20I%20am%20ready%20to%20bloom.%20I%27d%20love%20to%20book%20a%20wellness%20service.%20Please%20share%20your%20full%20list%20of%20waxing%20and%20healing%20rituals%20with%20me." 
+                   target="_blank"
+                   class="gold-bg text-white px-12 py-5 rounded-sm inline-block shadow-lg font-bold tracking-widest hover:scale-105 transition-transform">
+                    GENERAL BOOKING
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Affirmation Section -->
+    <section class="py-24 px-6 bg-cocoa text-sand text-center overflow-hidden relative border-y-2 border-gold-brand/20">
+        <div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none">
+            <img src="https://i.ibb.co/WNfhzxZQ/Gemini-Generated-Image-go4g2ago4g2ago4g.png" class="w-full h-full object-cover" alt="Background Texture">
+        </div>
+        <div class="max-w-3xl mx-auto relative z-10">
+            <i data-lucide="quote" class="w-12 h-12 mx-auto mb-8 text-gold-brand opacity-80"></i>
+            <h2 class="text-3xl md:text-4xl italic font-serif leading-relaxed mb-8">
+                "I honor the strength in my softness. I celebrate the vessel that carries my soul. I am <span class="text-gold-brand font-bold">blooming</span> in my own time."
+            </h2>
+            <p class="uppercase tracking-widest text-sm text-gold-brand font-bold">Your Post-Ritual Affirmation</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-white py-16 px-6 border-t border-sand">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+            <div class="col-span-2">
+                <div class="flex items-center gap-3 mb-6">
+                    <img src="https://i.ibb.co/WNfhzxZQ/Gemini-Generated-Image-go4g2ago4g2ago4g.png" class="w-12 h-12 rounded-full object-cover border border-gold-brand" alt="Ember & Bloom Footer Logo">
+                    <h2 class="heading-font text-3xl font-bold text-gold-brand">Ember & Bloom</h2>
+                </div>
+                <p class="text-cocoa/80 font-bold max-w-sm mb-8">
+                    Luxury Self-Care Sanctuary. Body Wellness Studio. Safe space for every body, every skin tone, and every story.
+                </p>
+                <div class="flex space-x-6 mb-8">
+                    <a href="https://www.instagram.com/emberandbloom.ke?igsh=MTZjc3AyN2Z1OGJycw==" target="_blank" class="hover:text-gold-brand transition-colors"><i data-lucide="instagram" class="w-6 h-6 text-gold-brand"></i></a>
+                    <a href="https://www.tiktok.com/@emberandbloom.ke?_r=1&_t=ZS-94GSgpe9pSe" target="_blank" class="hover:text-gold-brand transition-colors">
+                        <svg class="w-6 h-6 fill-current text-gold-brand" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.03 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.9-.32-1.98-.23-2.81.33-.85.51-1.44 1.43-1.58 2.41-.05.5-.05 1.01 0 1.5.21 1.05.9 2 1.8 2.55.74.45 1.62.63 2.49.57 1.12-.07 2.15-.65 2.82-1.55.45-.64.7-1.4.73-2.18.06-4.07.02-8.15.01-12.22z"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/share/18KGV2UiQG/" target="_blank" class="hover:text-gold-brand transition-colors"><i data-lucide="facebook" class="w-6 h-6 text-gold-brand"></i></a>
+                </div>
+                <div class="pt-2">
+                    <a href="https://wa.me/254140118820?text=Hello%20Ember%20%26%20Bloom%2C%20I%20am%20ready%20to%20bloom.%20I%27d%20love%20to%20book%20a%20wellness%20ritual.%20Please%20guide%20me%20forward." 
+                       target="_blank"
+                       class="gold-bg text-white px-8 py-4 rounded-sm uppercase tracking-widest font-bold text-sm shadow-xl inline-block">
+                        Book Your Ritual
+                    </a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="font-bold mb-6 uppercase tracking-widest text-sm text-gold-brand">Sanctuary Hours</h4>
+                <ul class="text-cocoa/80 text-sm space-y-3 font-bold">
+                    <li>Monday - Friday: 9am - 7pm</li>
+                    <li>Saturday: 10am - 6pm</li>
+                    <li>Sunday: Closed for Renewal</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-bold mb-6 uppercase tracking-widest text-sm text-gold-brand">Contact Us</h4>
+                <ul class="text-cocoa/80 text-sm space-y-3 font-bold">
+                    <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-gold-brand"></i> +254 140 118820</li>
+                    <li class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-gold-brand"></i> Donholm Phase 5, Nairobi</li>
+                    <li><a href="https://wa.me/254140118820?text=Hello%20Ember%20%26%20Bloom%2C%20I%20am%20ready%20to%20bloom.%20Please%20share%20your%20ritual%20menu%20with%20me." 
+                           target="_blank"
+                           class="text-gold-brand hover:underline">Chat on WhatsApp</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-16 mt-16 border-t border-sand text-center text-xs text-cocoa/40 uppercase tracking-[0.3em] font-bold">
+            &copy; 2026 Ember & Bloom. All Stories Welcome.
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/254140118820?text=Hello%20Ember%20%26%20Bloom%2C%20I%20am%20ready%20to%20bloom.%20I%27d%20love%20to%20book%20a%20wellness%20service." 
+       target="_blank"
+       class="fixed bottom-8 right-8 z-[60] bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-all flex items-center justify-center group" title="Book via WhatsApp">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs group-hover:ml-2 transition-all duration-500 text-sm whitespace-nowrap font-bold">Book Now</span>
+    </a>
+
+    <script>
+        lucide.createIcons();
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('shadow-lg', 'py-3');
+                nav.classList.remove('py-4');
+            } else {
+                nav.classList.remove('shadow-lg', 'py-3');
+                nav.classList.add('py-4');
+            }
+        });
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
